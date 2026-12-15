@@ -16,23 +16,22 @@ Where information is not available, the manual says so and does not estimate it.
 
 ## Contents
 
-1. Key facts
-2. Transition timetable
-3. Step 1: Confirm the business model assessment
-4. Step 2: Map every line item to its category
-5. Step 3: Restate the comparative year
-6. Step 4: Prepare the new and changed notes
-7. Step 5: Change the statement of cash flows
-8. Step 6: Change the quarterly reports
-9. Step 7: Manage the covenant and investor measures
-10. Controls and sign-off
-11. Checklist
-12. Glossary
-13. References
+**Background:** A. Key facts · B. Transition timetable
+
+**Steps** (each step's sub-sections carry its number, e.g. Step 3 → 3.1–3.8):
+- Step 1: Confirm the business model assessment
+- Step 2: Map every line item to its category (2.1–2.2)
+- Step 3: Restate the comparative year (3.1–3.8)
+- Step 4: Prepare the new and changed notes (4.1–4.5)
+- Step 5: Change the statement of cash flows (5.1–5.2)
+- Step 6: Change the quarterly reports (6.1–6.5)
+- Step 7: Manage the covenant and investor measures (7.1–7.2)
+
+**Tools:** C. Controls and sign-off · D. Checklist · E. Glossary · F. References
 
 ---
 
-## 1. Key facts
+## A. Key facts
 
 | Item | Position |
 |---|---|
@@ -58,7 +57,7 @@ Where information is not available, the manual says so and does not estimate it.
 
 ---
 
-## 2. Transition timetable
+## B. Transition timetable
 
 | Phase | Dates | Main tasks | Owner | Output |
 |---|---|---|---|---|
@@ -68,15 +67,15 @@ Where information is not available, the manual says so and does not estimate it.
 | 4. Capture comparatives | All of FY 2026-27 (to 30 Jun 2027) | Post FY 2026-27 transactions to the new sub-codes, including re-coding July–December 2026 | Financial Controller | FY 2026-27 data on both bases |
 | 5. Lender | By 30 Jun 2027 | Agree the covenant basis in writing (Step 7) | CFO, Treasury, Legal | Bank confirmation or amendment |
 | 6. Dry run | Jul – Sep 2027 | Restate FY 2026-27 (Step 3); draft the notes (Step 4) and cash flows (Step 5); auditor review | Financial Reporting, auditors | Shadow FY 2026-27 statements |
-| 7. First interim | Quarter to 30 Sep 2027 | IFRS 18 headings and subtotals; C5 reconciliations (Step 6) | Financial Reporting | Q1 FY 2027-28 report |
-| 8. Remaining interims | Half year to 31 Dec 2027; quarter to 31 Mar 2028 | Same as phase 7 | Financial Reporting | Interim reports |
-| 9. First annual | Year to 30 Jun 2028 | Full IFRS 18 statements with the C3 reconciliation | CFO, Audit Committee | Audited FY 2027-28 financial statements |
+| 7. First interim | Quarter to 30 Sep 2027; prepare and file by 30 Oct 2027 | IFRS 18 headings and subtotals; C5 reconciliations (Step 6) | Financial Reporting | Q1 FY 2027-28 report |
+| 8. Remaining interims | Half year to 31 Dec 2027 (by 29 Feb 2028); quarter to 31 Mar 2028 (by 30 Apr 2028) | Same as phase 7 | Financial Reporting | Interim reports |
+| 9. First annual | Year to 30 Jun 2028; lay before AGM by 28 Oct 2028 | Full IFRS 18 statements with the C3 reconciliation | CFO, Audit Committee | Audited FY 2027-28 financial statements |
 
-Interim and annual filing deadlines follow the Companies Act 2017 and PSX requirements already applied by Saher. IFRS 18 does not change them.
+Deadlines are from the Companies Act 2017: sections 237(1) for quarterly reports and 223(2) for annual statements [R9]. See 6.5. IFRS 18 does not change them, but the first IFRS 18 reports need extra preparation time, so start each close early.
 
 ---
 
-## 3. Step 1: Confirm the business model assessment
+## Step 1: Confirm the business model assessment
 
 IFRS 18 classifies some items differently for entities whose main business is investing in assets or providing finance to customers (IFRS 18.49–58, p. A1013; B30–B41, p. A1041). The normal rules apply only once that is ruled out.
 
@@ -91,9 +90,9 @@ IFRS 18 classifies some items differently for entities whose main business is in
 
 ---
 
-## 4. Step 2: Map every line item to its category
+## Step 2: Map every line item to its category
 
-### 4.1 Mapping table
+### 2.1 Mapping table
 
 | Ledger group / line item | IAS 1 presentation today | IFRS 18 category | IFRS 18 line item | Reference |
 |---|---|---|---|---|
@@ -112,7 +111,7 @@ IFRS 18 classifies some items differently for entities whose main business is in
 | Interest on lease liabilities | Finance costs | **Financing** | Interest on lease liabilities | 61(a); B53(c), B54(c), p. A1047 |
 | Taxation | Taxation | **Income taxes** | Income tax expense | 67, p. A1017 |
 
-### 4.2 Rules for the ledger
+### 2.2 Rules for the ledger
 
 1. **Create sub-codes** under "other income", "other expenses" and "finance costs" so that each row above has its own code. Give each code a category attribute (operating, investing, financing or income taxes) in the ERP.
 2. **Never post to a generic "other" code.** IFRS 18 allows the label "other" only when no more informative label exists (B25–B26, p. A1039).
@@ -122,11 +121,11 @@ IFRS 18 classifies some items differently for entities whose main business is in
 
 ---
 
-## 5. Step 3: Restate the comparative year
+## Step 3: Restate the comparative year
 
 The steps below use FY 2025-26 figures from the Paper as a rehearsal. In the dry run (phase 6), repeat them with FY 2026-27 figures.
 
-### Step 3.1 Start from the IAS 1 statement as issued
+### 3.1 Start from the IAS 1 statement as issued
 
 | IAS 1 (Rs m) | |
 |---|---:|
@@ -144,7 +143,7 @@ The steps below use FY 2025-26 figures from the Paper as a rehearsal. In the dry
 | Taxation | (450) |
 | Profit for the year | 1,060 |
 
-### Step 3.2 Break down the mixed lines
+### 3.2 Break down the mixed lines
 
 | Line | Total | Breakdown | Check |
 |---|---:|---|---|
@@ -152,9 +151,9 @@ The steps below use FY 2025-26 figures from the Paper as a rehearsal. In the dry
 | Other expenses | 95 | WPPF and WWF 70 + exchange loss 25 | 95 ✓ |
 | Finance costs | 410 | Running finance and term loan 350 + lease interest 60 | 410 ✓ |
 
-### Step 3.3 Assign each piece to its category
+### 3.3 Assign each piece to its category
 
-Use the mapping table in §4.1.
+Use the mapping table in 2.1.
 
 | Category | Items | Total (Rs m) |
 |---|---|---:|
@@ -164,22 +163,22 @@ Use the mapping table in §4.1.
 | Income taxes | −450 | (450) |
 | **Profit for the year** | | **1,060** |
 
-### Step 3.4 Build the subtotals
+### 3.4 Build the subtotals
 
 | Subtotal | Calculation | Rs m | Reference |
 |---|---|---:|---|
 | Operating profit | Operating category | 1,665 | 70, p. A1017 |
-| Profit before financing and income taxes | 1,665 + 255 | 1,920 | 71 |
-| Profit before income taxes | 1,920 − 410 | 1,510 | 118(e) |
-| Profit for the year | 1,510 − 450 | 1,060 | 72 |
+| Profit before financing and income taxes | 1,665 + 255 | 1,920 | 71, p. A1017 |
+| Profit before income taxes | 1,920 − 410 | 1,510 | Additional subtotal permitted by 24, p. A1008 (not an MPM: 118(e), p. A1027) |
+| Profit for the year | 1,510 − 450 | 1,060 | 72, p. A1017 |
 
-### Step 3.5 Lay out the restated statement
+### 3.5 Lay out the restated statement
 
-Use the layout in Paper §4.3, line for line:
+Use the layout in section 4.3 of the Paper, line for line:
 
 > Revenue → Cost of sales → **Gross profit** → Distribution costs → Administrative expenses → Scrap sales → Gain on disposal of delivery vehicles → WPPF and WWF (employee benefits not included in the lines above) → Exchange loss on amounts owed to a foreign supplier → **Operating profit** → Interest income on bank deposits and T-bills → Dividend income → Share of profit of associate → **Profit before financing and income taxes** → Interest on running finance and term loan → Interest on lease liabilities → **Profit before income taxes** → Income tax expense → **Profit for the year**
 
-### Step 3.6 Prepare the C3 reconciliation
+### 3.6 Prepare the C3 reconciliation
 
 IFRS 18.C3 (p. A1072) requires, for the comparative year, a reconciliation of **each line item** between the restated amounts and the IAS 1 amounts.
 
@@ -191,7 +190,7 @@ IFRS 18.C3 (p. A1072) requires, for the comparative year, a reconciliation of **
 | Share of profit of associate | 75 | – | 75 | – | – |
 | Taxation | (450) | – | – | – | (450) |
 
-### Step 3.7 Run the control checks
+### 3.7 Run the control checks
 
 | Check | Expected result |
 |---|---|
@@ -203,13 +202,13 @@ IFRS 18.C3 (p. A1072) requires, for the comparative year, a reconciliation of **
 
 If any check fails, the cause is a mapping or posting error, not an IFRS 18 effect. Investigate before going further.
 
-### Step 3.8 Disclose the reclassification
+### 3.8 Disclose the reclassification
 
-IFRS 18.33 (p. A1010) requires disclosure of the nature, amount and reason for each reclassification of comparatives. The C3 table and the transition note in Step 4.4 cover this.
+IFRS 18.33 (p. A1010) requires disclosure of the nature, amount and reason for each reclassification of comparatives. The C3 table and the transition note in 4.4 cover this.
 
 ---
 
-## 6. Step 4: Prepare the new and changed notes
+## Step 4: Prepare the new and changed notes
 
 ### 4.1 Expenses-by-nature note (IFRS 18.83, p. A1020)
 
@@ -250,7 +249,7 @@ A qualitative description of the nature of expenses in each function line is req
 1. **Build an MPM register.** List every subtotal of income and expenses used in public communications: investor briefings, press releases, PSX announcements and the directors' report. Oral communications and social media are excluded (B119, p. A1065).
 2. **Test each subtotal:**
    - Is it listed in paragraph 118? If so, it is not an MPM. "Operating profit before depreciation, amortisation and IAS 36 impairments" is in the list.
-   - If it is not listed, treat it as an MPM. Paragraph 119 presumes it communicates management's view.
+   - If it is not listed, treat it as an MPM. Paragraph 119 (p. A1027) presumes it communicates management's view.
 3. **Results for Saher:**
 
 | Measure | Calculation (Rs m) | Amount | MPM? |
@@ -269,12 +268,12 @@ A qualitative description of the nature of expenses in each function line is req
 | Dividend income | 40 | (12) |
 | Gain on disposal of delivery vehicles | (30) | 9 |
 
-5. **Draft the note.** Use the wording in Paper Appendix A, including the required statement that MPMs give management's view and may not be comparable with similarly labelled measures of other entities (122). Disclose the tax-effect method (123(e)). Saher has no non-controlling interests.
-6. **If a measure later changes,** explain the change and restate comparatives (124).
+5. **Draft the note.** Use the wording in Paper Appendix A, including the required statement that MPMs give management's view and may not be comparable with similarly labelled measures of other entities (122, p. A1028). Disclose the tax-effect method (123(e), p. A1028). Saher has no non-controlling interests.
+6. **If a measure later changes,** explain the change and restate comparatives (124, p. A1028).
 
 ### 4.4 Transition note (C3)
 
-> The Company applied IFRS 18 from 1 July 2027 retrospectively and restated comparative information for the year ended 30 June 2027. The changes affect presentation only. Profit for the year, earnings per share and equity are unchanged. A reconciliation of each line item is set out below. [Insert the Step 3.6 table for FY 2026-27.]
+> The Company applied IFRS 18 from 1 July 2027 retrospectively and restated comparative information for the year ended 30 June 2027. The changes affect presentation only. Profit for the year, earnings per share and equity are unchanged. A reconciliation of each line item is set out below. [Insert the 3.6 table for FY 2026-27.]
 
 ### 4.5 Accounting policy wording
 
@@ -284,7 +283,7 @@ A qualitative description of the nature of expenses in each function line is req
 
 ---
 
-## 7. Step 5: Change the statement of cash flows
+## Step 5: Change the statement of cash flows
 
 ### 5.1 What changes
 
@@ -317,7 +316,7 @@ A qualitative description of the nature of expenses in each function line is req
 
 ---
 
-## 8. Step 6: Change the quarterly reports
+## Step 6: Change the quarterly reports
 
 Saher reports quarterly under IAS 34. In the first year of IFRS 18 (FY 2027-28), the requirements below apply to every interim report.
 
@@ -327,7 +326,7 @@ Saher reports quarterly under IAS 34. In the first year of IFRS 18 (FY 2027-28),
 |---|---|---|
 | Headings and subtotals | Present each heading expected to be used in the annual statements, plus operating profit and profit before financing and income taxes, in the condensed statement of profit or loss. This applies even though IAS 34.10 normally allows only the headings used in the last annual statements | C4, p. A1072 |
 | Reconciliations | For each line item, reconcile restated to previously reported amounts for the comparative quarter **and** the comparative year-to-date period | C5, p. A1072 |
-| MPMs | A subtotal that relates only to interim periods can be an MPM only in the interim statements | B120 |
+| MPMs | A subtotal that relates only to interim periods can be an MPM only in the interim statements | B120, p. A1065 |
 | Cash flows | Apply the IAS 7 changes in the condensed statement of cash flows | [R2] |
 
 ### 6.2 FY 2027-28 interim calendar
@@ -344,9 +343,35 @@ Saher reports quarterly under IAS 34. In the first year of IFRS 18 (FY 2027-28),
 
 If the bank tests the covenant quarterly, report EBITDA on both Basis A and Basis B until the bank confirms the basis in writing (Step 7).
 
+### 6.4 Template: C5 reconciliation for each interim report
+
+Complete one table for the comparative quarter. For the half-year and Q3 reports, complete a second table for the comparative year-to-date period. Fill in from the re-coded FY 2026-27 ledger.
+
+| IAS 1 line item, as previously reported (Rs m) | As reported | Operating | Investing | Financing | Income taxes |
+|---|---:|---:|---:|---:|---:|
+| Other income (interest, dividends, scrap sales, vehicle gains) | … | … | … | – | – |
+| Other expenses (WPPF and WWF, exchange loss) | … | … | – | – | – |
+| Finance costs (borrowings, leases) | … | – | – | … | – |
+| Share of profit of associate | … | – | … | – | – |
+| Taxation | … | – | – | – | … |
+| **Check:** profit for the period unchanged | … | | | | |
+
+Use the same control checks as 3.7 for each interim period.
+
+### 6.5 Statutory deadlines for FY 2027-28 [R9]
+
+| Report | Period end | Deadline | Basis |
+|---|---|---|---|
+| Q1 | 30 Sep 2027 | 30 Oct 2027 (30 days) | s. 237(1)(a) |
+| Half year (limited scope review by auditors) | 31 Dec 2027 | 29 Feb 2028 (60 days) | s. 237(1)(b) |
+| Q3 | 31 Mar 2028 | 30 Apr 2028 (30 days) | s. 237(1)(a) |
+| Annual (laid before the AGM) | 30 Jun 2028 | 28 Oct 2028 (120 days) | s. 223(2) |
+
+Under s. 237(2), quarterly statements are posted on the company website and sent electronically to SECP, PSX and the registrar within these periods. Deadlines are based on the SECP text of the Act updated to 18 August 2022 [R9]. Company Secretarial should confirm there has been no later amendment.
+
 ---
 
-## 9. Step 7: Manage the covenant and investor measures
+## Step 7: Manage the covenant and investor measures
 
 ### 7.1 Covenant (EBITDA ≥ 4 × finance costs; minimum EBITDA = 4 × 410 = 1,640)
 
@@ -371,7 +396,7 @@ If the bank tests the covenant quarterly, report EBITDA on both Basis A and Basi
 
 ---
 
-## 10. Controls and sign-off
+## C. Controls and sign-off
 
 | Control | Performed by | Evidence |
 |---|---|---|
@@ -385,7 +410,7 @@ If the bank tests the covenant quarterly, report EBITDA on both Basis A and Basi
 
 ---
 
-## 11. Checklist
+## D. Checklist
 
 ### Mobilise and assess (Dec 2026 – Mar 2027)
 - [ ] Project lead appointed; Audit Committee briefed
@@ -414,7 +439,8 @@ If the bank tests the covenant quarterly, report EBITDA on both Basis A and Basi
 
 ### First interim (Q1 FY 2027-28)
 - [ ] New headings and subtotals in the condensed statements (C4)
-- [ ] C5 reconciliations for the quarter to 30 Sep 2026
+- [ ] C5 reconciliations for the quarter to 30 Sep 2026 (template 6.4)
+- [ ] Q1 report filed by 30 Oct 2027
 - [ ] Interim MPMs identified and disclosed
 - [ ] Covenant reported on the agreed basis
 
@@ -426,7 +452,7 @@ If the bank tests the covenant quarterly, report EBITDA on both Basis A and Basi
 
 ---
 
-## 12. Glossary
+## E. Glossary
 
 | Term | Meaning in this manual |
 |---|---|
@@ -437,7 +463,7 @@ If the bank tests the covenant quarterly, report EBITDA on both Basis A and Basi
 | Operating profit | Total of the operating category: 1,665 on FY 2025-26 figures (70) |
 | Profit before financing and income taxes | Operating profit plus the investing category: 1,920 (71) |
 | Specified main business activity | Investing in assets or providing finance to customers as a main business; Saher has neither (49) |
-| Function / nature | Expenses grouped by activity (cost of sales, distribution, administration) or by type (depreciation, employee benefits) (78–81) |
+| Function / nature | Expenses grouped by activity (cost of sales, distribution, administration) or by type (depreciation, employee benefits) (78–81, p. A1019) |
 | Mixed presentation | Some operating lines by function and some by nature, such as the WPPF and WWF line (B82; [R5]) |
 | MPM | Management-defined performance measure: a subtotal used in public communications that IFRS does not specify (117) |
 | Public communications | Management commentary, press releases and investor presentations; not oral communications or social media (B119) |
@@ -451,9 +477,9 @@ If the bank tests the covenant quarterly, report EBITDA on both Basis A and Basi
 
 ---
 
-## 13. References
+## F. References
 
-The same references as the Paper:
+The same references as the Paper, plus R9 for statutory deadlines:
 
 | Ref | Source | Link |
 |---|---|---|
@@ -465,3 +491,4 @@ The same references as the Paper:
 | R6 | SECP, S.R.O. 2444(I)/2025, 12 December 2025 | https://www.secp.gov.pk/document/sro-2444-of-2025-adoption-of-ifrs-18-and-ifrs-19/ |
 | R7 | ICAP, *Annual Report 2025*, Report of the Accounting Standards Board, pp. 162–163 | https://icap.org.pk/view/?add=per%2Ficap%2Fannualreports%2F&file=Reports-of-the-Boards-2025.pdf |
 | R8 | IFRS Foundation, *Jurisdictional Profile: Pakistan* | https://www.ifrs.org/content/dam/ifrs/publications/jurisdictions/pdf-profiles/pakistan-ifrs-profile.pdf |
+| R9 | SECP, *The Companies Act, 2017* (updated 18 August 2022), sections 223(2) and 237 (manual only) | https://www.secp.gov.pk/document/the-companies-act-2017-updated-18-aug-2022/ |
